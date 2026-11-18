@@ -1,4 +1,4 @@
-# HackPad V1
+# AkiPad V1
 
 This is my custom macro pad project built around the Seeed Studio XIAO RP2040.  
 It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighting.
@@ -15,9 +15,9 @@ It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighti
 
 ## Project Images
 
-### Overall HackPad
+### Overall AkiPad
 
-![Overall HackPad](Media/MainPic.png)
+![Overall AkiPad](Media/MainPic.png)
 
 ### Parts
 
@@ -46,7 +46,7 @@ It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighti
 | LEDs | 6 | SK6812 MINI-E RGB NeoPixels |
 | Screws | 4 | M3x16mm Socket Head Cap Screws |
 | Inserts | 4 | M3 Brass Heat-Set Inserts (5mm OD, 4mm Length) |
-| PCB | 1 | Custom 2-Layer Hackpad PCB |
+| PCB | 1 | Custom 2-Layer AkiPad PCB |
 | Feet | 4 | Adhesive rubber bumpons (screw size may be 3x20 if needed) |
 
 ## Firmware
