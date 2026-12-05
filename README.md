@@ -39,7 +39,7 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 
 | Item | Quantity | Description |
 | :--- | :---: | :--- |
-| MCU | 1 | Seeed Studio XIAO RP2040 (Unsoldered) |
+| MCU | 1 | Seeed Studio XIAO RP2040  |
 | Switches | 6 | MX-Style Mechanical Switches |
 | Keycaps | 6 | White Blank DSA Profile Keycaps |
 | Encoders | 2 | EC11 Rotary Encoders |
@@ -49,12 +49,13 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 | Screws | 4 | M3x16mm Socket Head Cap Screws |
 | Inserts | 4 | M3 Brass Heat-Set Inserts (5mm OD, 4mm Length) |
 | PCB | 1 | Custom 2-Layer AkiPad PCB |
-| Feet | 4 | Adhesive rubber bumpons (screw size may be 3x20 if needed) |
+| Feet | 4 | Adhesive rubber bumpons (optional) |
+| Soldering Iron | 1 | Still trying to find one |
 
 ## Case
 
-- **First case:** designed in Fusion 360. Files are in `CAD/Case V1/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`).
-- **New case:** built in Onshape. Files are in `CAD/Case V2/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`). It has a 6 degree typing tilt, a low top with two key slots, and screws in from the bottom into heat-set inserts. Print the top case face down, the bottom case on its underside and two knobs top down, all without supports.
+- **First case:** designed in Fusion 360. Files are in `CAD/Case V1/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`). Took me SO LONG because it was first time doing CAD since junior high.
+- **New case:** built in Onshape. Files are in `CAD/Case V2/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`,'AllPartsTogether.step' ). This case is much better than V1, it screws in from the bottom and it is much tigher and cleaner. It has a slight tilt for 'ergonomics'. 
 
 ## Firmware
 
