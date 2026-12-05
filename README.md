@@ -53,8 +53,8 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 
 ## Case
 
-- **First case:** designed in Fusion 360. Files are in `CAD/Fusion 360 Case/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`).
-- **New case:** built in Onshape. Files are in `CAD/Onshape Case/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`). It has a 6 degree typing tilt, a low top with two key slots, and screws in from the bottom into heat-set inserts. Print the top case face down, the bottom case on its underside and two knobs top down, all without supports.
+- **First case:** designed in Fusion 360. Files are in `CAD/Case V1/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`).
+- **New case:** built in Onshape. Files are in `CAD/Case V2/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`). It has a 6 degree typing tilt, a low top with two key slots, and screws in from the bottom into heat-set inserts. Print the top case face down, the bottom case on its underside and two knobs top down, all without supports.
 
 ## Firmware
 
@@ -69,8 +69,8 @@ Firmware is in `Firmware/main.py`. Right now it is set up for:
 
 - `Firmware/` - KMK firmware
 - `PCB/` - KiCad files
-- `CAD/` - full CAD model, plus both cases (`Fusion 360 Case/` and `Onshape Case/`)
-- `Production/PCB/` - gerbers and drill files
+- `CAD/` - full CAD model, plus both cases (`Case V1/` from Fusion 360 and `Case V2/` from Onshape)
+- `Production/` - `gerbers.zip` with the gerbers and drill files
 - `Media/` - README images
 
 ## Notes
