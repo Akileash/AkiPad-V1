@@ -3,6 +3,8 @@
 This is my custom macro pad project built around the Seeed Studio XIAO RP2040.  
 It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighting.
 
+This was my first ever end-to-end project where I designed both the PCB and the CAD! It was possibly the most fun project I've done. I loved taking the time to figure things out and really push the limits of the Hackpad kit to get the most out of it. Thank you, Hack Club, for this amazing opportunity!!
+
 ## Features
 
 - 6 MX-style mechanical switches
@@ -10,7 +12,7 @@ It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighti
 - 0.91" I2C OLED display (128x32)
 - 6 SK6812 MINI-E RGB LEDs
 - Custom 2-layer PCB designed in KiCad
-- Custom case designed in CAD
+- Custom case: first designed in Fusion 360, new case built in Onshape
 - KMK-based firmware configuration
 
 ## Project Images
@@ -49,6 +51,11 @@ It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighti
 | PCB | 1 | Custom 2-Layer AkiPad PCB |
 | Feet | 4 | Adhesive rubber bumpons (screw size may be 3x20 if needed) |
 
+## Case
+
+- **First case:** designed in Fusion 360. Files are in `Production/Case/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`).
+- **New case:** built in Onshape. Files are in `Production/Case/Onshape/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`). It has a 6 degree typing tilt, a low top with two key slots, and screws in from the bottom into heat-set inserts. Print the top case face down, the bottom case on its underside and two knobs top down, all without supports.
+
 ## Firmware
 
 Firmware is in `Firmware/main.py`. Right now it is set up for:
@@ -63,7 +70,8 @@ Firmware is in `Firmware/main.py`. Right now it is set up for:
 - `Firmware/` - KMK firmware
 - `PCB/` - KiCad files
 - `CAD/` - complete CAD model
-- `Production/Case/` - case production parts
+- `Production/Case/` - case production parts (first case, plus the new case in `Onshape/`)
+- `Production/PCB/` - gerbers and drill files
 - `Media/` - README images
 
 ## Notes
