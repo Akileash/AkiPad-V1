@@ -3,6 +3,8 @@
 This is my custom macro pad project built around the Seeed Studio XIAO RP2040.  
 It has a compact 6-key layout, two rotary encoders, a 0.91" OLED, and RGB lighting.
 
+I built this hackpad to start learning about PCB design and CAD. I also wanted to use the keys to somehow make my photography editing workflow quicker, not exactly sure how yet, but I'll figure it out soon enough.
+
 This was my first ever end-to-end project where I designed both the PCB and the CAD! It was possibly the most fun project I've done. I loved taking the time to figure things out and really push the limits of the Hackpad kit to get the most out of it. Thank you, Hack Club, for this amazing opportunity!!
 
 ## Features
