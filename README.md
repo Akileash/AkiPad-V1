@@ -21,21 +21,28 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 
 ### Overall AkiPad
 
-![Overall AkiPad](Media/MainPic.png)
+![Overall AkiPad](assets/MainPic.png)
+
+### Version 1 of the case
+
+My first case, made in Fusion 360.
+
+![V1 case](assets/V1_Case.png)
+![V1 layout in Fusion](assets/V1_Layout.png)
 
 ### Parts
 
-![Parts](Media/Parts.png)
+![Parts](assets/Parts.png)
 
 ### PCB
 
-![PCB](Media/PCB.png)
+![PCB](assets/PCB.png)
 
 ### Schematics
 
-![Schematic 1](Media/Schematic1.png)
-![Schematic 2](Media/Schematic2.png)
-![Schematic 3](Media/Schematic3.png)
+![Schematic 1](assets/Schematic1.png)
+![Schematic 2](assets/Schematic2.png)
+![Schematic 3](assets/Schematic3.png)
 
 ## Bill of Materials (BOM)
 
@@ -56,12 +63,12 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 
 ## Case
 
-- **First case:** designed in Fusion 360. Files are in `CAD/Case V1/` (`TopPart.step`, `Bottom Plate.step`, `MiddleBracket.step`, `RotaryEncoderDial.step`). Took me SO LONG because it was first time doing CAD since junior high.
-- **New case:** built in Onshape. Files are in `CAD/Case V2/` (`Top Case.step`, `Bottom Case.step`, `Knob.step`,'AllPartsTogether.step' ). This case is much better than V1, it screws in from the bottom and it is much tigher and cleaner. It has a slight tilt for 'ergonomics'. 
+- **First case:** designed in Fusion 360. The V1 case files aren't in the repo anymore, but they're still in the git history (pictured above). Took me SO LONG because it was first time doing CAD since junior high.
+- **New case:** built in Onshape. The full model is `cad/AkiPad_v2.step`, and the print-ready STLs are in `production/` (`top case.stl`, `bottom case.stl`, `knob.stl`). This case is much better than V1, it screws in from the bottom and it is much tighter and cleaner. It has a slight tilt for 'ergonomics'. 
 
 ## Firmware
 
-Firmware is in `Firmware/main.py`. Right now it is set up for:
+Firmware is in `firmware/KMK/main.py`. Right now it is set up for:
 
 - 6-key macro layout
 - dual encoder input
@@ -70,17 +77,19 @@ Firmware is in `Firmware/main.py`. Right now it is set up for:
 
 ## Repository Structure
 
-- `Firmware/` - KMK firmware
-- `PCB/` - KiCad files
-- `CAD/` - full CAD model, plus both cases (`Case V1/` from Fusion 360 and `Case V2/` from Onshape)
-- `Production/` - `gerbers.zip` with the gerbers and drill files
-- `Media/` - README images
+- `assets/` - README images
+- `cad/` - full CAD model of the current case (`AkiPad_v2.step`)
+- `firmware/` - KMK firmware (`KMK/main.py`) and flashing steps (`README.md`)
+- `pcb/` - KiCad files, with the custom libraries in `pcb/libraries/`
+- `production/` - `gerbers.zip` (gerbers and drill files), `main.py` (firmware) and the case STLs (`top case.stl`, `bottom case.stl`, `knob.stl`)
 
 ## Notes
 
-Images used in this README are stored in `Media/`:
+Images used in this README are stored in `assets/`:
 
 - `MainPic.png`
+- `V1_Case.png`
+- `V1_Layout.png`
 - `Parts.png`
 - `PCB.png`
 - `Schematic1.png`

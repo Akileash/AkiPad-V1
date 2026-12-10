@@ -1,8 +1,7 @@
-PCB/Hackpad-backups/
-PCB/fp-info-cache
-*.kicad_prl
-PCB/Imported Hackpad/
-PCB/gerbers/
+pcb/Hackpad-backups/
+pcb/fp-info-cache
+pcb/Imported Hackpad/
+pcb/gerbers/
 *.lck
 
-PCB/Hackpad.pretty/Letter.pdf
+pcb/libraries/Hackpad.pretty/Letter.pdf
