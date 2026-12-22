@@ -17,6 +17,10 @@ This was my first ever end-to-end project where I designed both the PCB and the 
 - Custom case: first designed in Fusion 360, new case built in Onshape
 - KMK-based firmware configuration
 
+## Matrix
+
+Since I really wanted to have two rotary encoders but ran out of pins, I used this rogue method called the [Japanese duplex matrix](https://kbd.news/The-Japanese-duplex-matrix-1391.html). It's different from the usual matrix because the diode directions are swapped, which let me have pins for the rotary encoders.
+
 ## Project Images
 
 ### Overall AkiPad
